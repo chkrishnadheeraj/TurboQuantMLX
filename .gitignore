@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# MLX / HuggingFace model cache (don't commit model weights — they're huge)
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.mlx
+tokenizer.model
+models/
+model_cache/
+
+# turboquant_mlx clone (installed as dependency, not committed)
+turboquant_mlx/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and output
+*.log
+*.out
+outputs/
+runs/
